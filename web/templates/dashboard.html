@@ -47,7 +47,7 @@
         {% for key, title, unit, color in [('temperature', 'Temperature', '°C', '#ef5350'), ('ph', 'pH', 'pH', '#3987ef'), ('oxygen', 'Dissolved oxygen', 'mg/L', '#21a46b')] %}
           <article class="panel chart-panel">
             <div class="panel-heading">
-              <h2>{{ title }} <span>(last 24 hours)</span></h2>
+              <h2>{{ title }} </h2>
               <button class="plain-button expand-chart" data-chart="chart-{{ key }}" aria-label="Open {{ title }} graph" title="Open graph">↗</button>
             </div>
             <canvas id="chart-{{ key }}" data-key="{{ key }}" data-unit="{{ unit }}" data-color="{{ color }}" aria-label="{{ title }} history chart"></canvas>
